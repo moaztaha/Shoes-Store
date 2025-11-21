@@ -1,0 +1,76 @@
+[
+    {
+        "id":1,
+        "image":"/Images/product1.jpg",
+        "secondImage":"/Images/product1.jpg",
+        "productname":"AirRunner Sneakers",
+        "price":"$89.00",
+        "tag":"new"
+    },
+
+    {
+        "id":2,
+        "image":"/Images/product2.jpg",
+        "secondImage":"/Images/product2.jpg",
+        "productname":"Urbanflex Trainers",
+        "price":"$65.00",
+        "oldprice":"$80.00",
+        "tag":"sale"
+    },
+
+    {
+        "id":3,
+        "image":"/Images/product3.jpg",
+        "secondImage":"/Images/product4.jpg",
+        "productname":"Comfort walk loafers",
+        "price":"$72.00",
+        "tag":"new"
+    },
+
+    {
+        "id":4,
+        "image":"/Images/product5.jpg",
+        "secondImage":"/Images/product5.jpg",
+        "productname":"Velocity Running shoes",
+        "price":"$99.00",
+        "tag":"new"
+    },
+
+    {
+        "id":5,
+        "image":"/Images/product6.jpg",
+        "secondImage":"/Images/product6.jpg",
+        "productname":"Streetstyle Canavs shoes",
+        "price":"$58.00",
+        "oldprice":"$75.00",
+        "tag":"sale"
+    },
+
+    {
+        "id":6,
+        "image":"/Images/product2.jpg",
+        "secondImage":"/Images/product2.jpg",
+        "productname":"Classic Leather Boots",
+        "price":"$110.00","tag":"new"
+    },
+
+    {
+        "id":7,
+        "image":"/Images/product3.jpg",
+        "secondImage":"/Images/product3.jpg",
+        "productname":"Urbanflex Trainers",
+        "price":"$89.00",
+        "tag":"new"
+    },
+
+    
+    {
+        "id":8,
+        "image":"/Images/product1.jpg",
+        "secondImage":"/Images/product1.jpg",
+        "productname":"AirRunner Sneakers",
+        "price":"$65.00",
+        "oldprice":"$80.00",
+        "tag":"sale"
+    }
+]
